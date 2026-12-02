@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050a14">
+  <meta name="robots" content="noindex">
+  <title>Central Motors · Natale 2026</title>
+  <script>document.documentElement.className = "js";</script>
+  <link rel="preload" as="image" type="image/webp" href="assets/bg-941.webp"
+        imagesrcset="assets/bg-640.webp 640w, assets/bg-941.webp 941w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <img class="bg" id="bg" alt="" fetchpriority="high" decoding="async"
+       src="assets/bg-941.webp"
+       srcset="assets/bg-640.webp 640w, assets/bg-941.webp 941w" sizes="100vw">
+
+  <main class="stage">
+    <p class="logo item" style="--top:9%;--d:.1s">Central Motors</p>
+    <span class="rule item" style="--top:12%;--d:.2s"></span>
+    <p class="season item" style="--top:14.8%;--d:.3s">Natale 2026</p>
+
+    <button class="video" id="video" type="button" aria-label="Riproduci il video di Natale 2026" style="--d:.45s">
+      <img class="thumb" alt="" decoding="async" fetchpriority="high"
+           src="assets/thumb-960.webp"
+           srcset="assets/thumb-640.webp 640w, assets/thumb-960.webp 960w, assets/thumb-1280.webp 1280w"
+           sizes="88vw">
+      <span class="play" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M9 6.2v11.6L18.2 12z" fill="#fff"/></svg>
+      </span>
+      <span class="duration">01:00</span>
+    </button>
+
+    <h1 class="claim item" style="--top:57.3%;--d:.7s">
+      <span class="claim__a">Un minuto da rivivere.</span>
+      <span class="claim__b">Un ricordo da conservare.</span>
+    </h1>
+
+    <a class="btn item" id="download" href="#" download style="--top:69.3%;--d:.9s">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3.5v12m0 0l-4.8-4.8M12 15.5l4.8-4.8"/><path d="M3.5 15.5v3.2c0 1 .8 1.8 1.8 1.8h13.4c1 0 1.8-.8 1.8-1.8v-3.2"/>
+      </svg>
+      <span>Scarica il video</span>
+    </a>
+    <p class="format item" style="--top:75.7%;--d:1s">MP4 · Full HD</p>
+
+    <span class="rule item" style="--top:81.5%;--d:1.1s"></span>
+    <p class="wish item" style="--top:86.3%;--d:1.2s">Buon Natale</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
